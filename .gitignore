@@ -1,0 +1,20 @@
+# Ignore Manuscripts and Research reports as requested
+HB_MSTE_*
+*.zip
+*.tar.gz
+
+# Python & Environment
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.env
+.venv/
+env/
+venv/
+
+# Colab / System
+.config/
+sample_data/
+.DS_Store

@@ -1,0 +1,2 @@
+emirate_id,zone_id,time_step,year,quarter,latitude,longitude,historical_consumption,temperature,precipitation,humidity,water_deficit
+Emirate_1,Zone_1_01,0,2023,1,24.4539,54.3773,125.4,24.2,12.5,58.0,14.8
