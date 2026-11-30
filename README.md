@@ -27,6 +27,7 @@ This repository contains the official implementation, experimental benchmarks, a
 ## 📂 Repository Structure
 
 ```
+├── operational_forecasting_system.py # Turnkey Industrial Decision-Support & Dispatch CLI
 ├── water_deficit_experiment.py       # Main experimental engine (Scikit-Learn estimator, CV, SHAP)
 ├── pipeline_topology_generator.py    # Generates 7-Emirates, 100-Zones WDN hydraulic graph
 ├── pipeline_network_topology.inp     # Official EPANET 2.2 model file (112 nodes, 183 pipes)
@@ -80,6 +81,22 @@ df_real = load_and_validate_real_dataset("your_utility_data.csv")
 # Run leakage-free spatial-temporal benchmark
 benchmark_results, _ = run_ablation_benchmark(df_real, scenario='scenario_a')
 ```
+
+### 5. Automated Operational Decision-Support (Control Room Mode)
+
+For control room engineers needing multi-horizon forward deficit projections, risk classification, and dispatch bulletins:
+
+```bash
+# Run forward forecasting for next 4 periods (generates CSV forecast + control room bulletin)
+python operational_forecasting_system.py --horizon 4
+
+# Or supply custom SCADA CSV
+python operational_forecasting_system.py --data your_scada_data.csv --horizon 4
+```
+
+Outputs:
+* `operational_deficit_forecast.csv`: Zone-level forecasts with 95% Confidence Intervals & Risk Classification (`NORMAL`, `WARNING`, `CRITICAL`).
+* `control_room_summary.txt`: Executive Dispatch Bulletin listing high-priority DMAs and pumping recommendations.
 
 ---
 
