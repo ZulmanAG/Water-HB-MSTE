@@ -1,7 +1,6 @@
 # Hierarchical Bayesian Multi-Scale Target Encoding (HB-MSTE) for Spatial-Temporal Water Deficit Prediction
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Research: Water Resources](https://img.shields.io/badge/Domain-Hydrology%20%26%20Spatial%20ML-brightgreen.svg)]()
 
 This repository contains the official implementation, experimental benchmarks, and hydraulic network topology models for **Hierarchical Bayesian Multi-Scale Target Encoding (HB-MSTE)** and **Network-Constrained Hierarchical Bayes (NC-HBTE)** applied to regional municipal water deficit prediction.
@@ -113,18 +112,5 @@ Outputs:
 
 ---
 
-## 📜 Citation
 
-If you use this codebase or methodology in your research, please cite:
 
-```bibtex
-@article{hbmste2026water,
-  title={Hierarchical Bayesian Multi-Scale Target Encoding for Spatial-Temporal Water Deficit Prediction in Regional Distribution Networks},
-  author={Multidisciplinary Research Team},
-  journal={Working Paper / In Review},
-  year={2026}
-}
-```
-
-## 📄 License
-This project is licensed under the MIT License.
