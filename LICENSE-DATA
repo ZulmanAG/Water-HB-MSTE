@@ -1,0 +1,19 @@
+Dataset License
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 [ZulmanAG]
+
+The following synthetic datasets included in Water-HB-MSTE are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+
+- pipeline_hydraulic_adjacency.csv
+- pipeline_graph_laplacian.csv
+- pipeline_network_topology.inp
+
+You are free to share, copy, redistribute, adapt, and use these datasets for any purpose, including commercial purposes, provided that appropriate attribution is given.
+
+License: https://creativecommons.org/licenses/by/4.0/
+
+These datasets represent synthetic water distribution network structures and are not claimed to represent actual operational infrastructure.
+
+Changes and modifications must be appropriately indicated when redistributing the datasets.
