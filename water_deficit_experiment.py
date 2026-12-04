@@ -6,9 +6,9 @@ Hierarchical Bayesian Multi-scale Target Encoding (HB-MSTE) and
 Network-Constrained Hierarchical Bayes (NC-HBTE) for
 Spatial-Temporal Water Deficit Prediction.
 
-Authors: Multidisciplinary Research Team
+Authors: Zulman Arif 
 Date: 2026
-License: MIT
+License: # SPDX-License-Identifier: Apache-2.0
 ================================================================================
 """
 
