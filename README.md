@@ -113,4 +113,6 @@ Outputs:
 ---
 
 
+✍️ If you wish to use this work, please cite:
+Arif, Z. (2026). HB-MSTE for Spatial-Temporal Water Deficit Prediction in Regional Distribution Networks. Research Square. https://doi.org/10.21203/rs.3.rs-11945150/v1
 
